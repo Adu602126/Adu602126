@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FF7A1A&center=true&vCenter=true&random=false&width=650&lines=Avenger.+Coder.+Builder.+%F0%9F%A6%BE;C%2B%2B+%7C+Java+%7C+Python+Developer;DSA+Problem+Solver+%F0%9F%A7%A0;Machine+Learning+Enthusiast+%F0%9F%A4%96;Cybersecurity+%26+DBMS+Expert+%F0%9F%9B%A1%EF%B8%8F;Building+the+Future...+One+Commit+at+a+Time" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FF7A1A&center=true&vCenter=true&random=false&width=650&lines=Avenger.+Coder.+Builder.+%F0%9F%A6%BE;C%2B%2B+%7C+Java+%7C+Python+Programmer;DSA+Problem+Solver+%F0%9F%A7%A0;Machine+Learning+Enthusiast+%F0%9F%A4%96;Cybersecurity+%26+DBMS+Expert+%F0%9F%9B%A1%EF%B8%8F;Building+the+Future...+One+Commit+at+a+Time" alt="Typing SVG" />
 </p>
 
 <br/>
